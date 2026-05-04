@@ -38,7 +38,7 @@ function Home() {
   return (
     <div className="home"> 
       <div className="hero"> 
-        <img src="/hero-banner.png" alt="Banner"/>
+        <img src={process.env.PUBLIC_URL + "/hero-banner.png"} alt="Banner"/>
       </div>
       <nav className="nav">
         <button> home </button>
@@ -61,32 +61,32 @@ function Home() {
           <div>TUSK MAGAZINE TUSK MAGAZINE TUSK MAGAZINE TUSK MAGAZINE TUSK MAGAZINE TUSK MAGAZINE TUSK MAGAZINE TUSK MAGAZINE</div>
         </div>
         <div className="about">
-          <div className="blue-box"> <img src="/neye_.png"/></div>
+          <div className="blue-box"> <img src={process.env.PUBLIC_URL + "/neye_.png"}/></div>
           <div className="about-text">
-            <img src="/tusk-logo.png"/>
+            <img src={process.env.PUBLIC_URL + "/tusk-logo.png"}/>
             <p className="caption">cal-state fullerton student-run magazine</p>
             <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
           </div>
         </div>
         <div className="grid">
           <div className="grid-square blue">T</div>
-          <div className="grid-square photo"> <img src="/eye_.png"/></div>
+          <div className="grid-square photo"> <img src={process.env.PUBLIC_URL + "/eye_.png"}/></div>
           <div className="grid-square blue">S</div>
-          <div className="grid-square photo"> <img src="/eye_.png"/></div>
+          <div className="grid-square photo"> <img src={process.env.PUBLIC_URL + "/eye_.png"}/></div>
 
-          <div className="grid-square photo"> <img src="/eye_.png"/></div>
+          <div className="grid-square photo"> <img src={process.env.PUBLIC_URL + "/eye_.png"}/></div>
           <div className="grid-square blue">U</div>
-          <div className="grid-square photo"> <img src="/eye_.png"/></div>
+          <div className="grid-square photo"> <img src={process.env.PUBLIC_URL + "/eye_.png"}/></div>
           <div className="grid-square blue">K</div>
       
           <div className="grid-square blue">2</div>
-          <div className="grid-square photo"> <img src="/eye_.png"/></div>
+          <div className="grid-square photo"> <img src={process.env.PUBLIC_URL + "/eye_.png"}/></div>
           <div className="grid-square blue">5</div>
           <div className="grid-square black"></div>
           
           <div className="grid-square black"></div>
           <div className="grid-square blue">T</div>
-          <div className="grid-square photo"> <img src="/eye_.png"/></div>
+          <div className="grid-square photo"> <img src={process.env.PUBLIC_URL + "/eye_.png"}/></div>
           <div className="grid-square blue">H</div>
         </div>
       </div>
